@@ -1,0 +1,9 @@
+mlflow
+pandera
+pytest
+pandas
+numpy
+scikit-learn
+codecarbon
+matplotlib
+seaborn
