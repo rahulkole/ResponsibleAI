@@ -39,11 +39,12 @@ pip install -r requirements.txt
 python -m src.train
 python -m src.evaluate
 ```
+Alternatively, You could just check out main.ipynb and run all cells. 
 
 4. Data: the repository includes `CMaps/train_FD001.txt` (the FD001 training file) used by the code. Other dataset files (FD002/FD003/FD004, test files, and RUL files) are not included to keep the repo small — you can download them from the original dataset link in the References section if needed.
 
 ## Key Results and Insights
-- **Models Compared**: Linear Regression (low emissions, moderate accuracy), Random Forest (balanced), Gradient Boosting (high accuracy, higher emissions).
+- **Models Compared**: Linear Regression (low emissions, moderate accuracy), Random Forest (highest accuracy, highest emissions), Gradient Boosting (99.5% of RF accuracy, 25% of RF emissions).
 - **Visualization**: Scatter plot of CO₂ emissions vs. Mean Absolute Error (MAE) illustrates trade-offs.
 - **Measure environmental cost**: Each training run logs CO₂ emissions so you can evaluate the ecological cost of higher-performing models.
 - **Model selection with constraints**: Use the included visualization and numeric summaries to choose models under accuracy-emissions constraints.
